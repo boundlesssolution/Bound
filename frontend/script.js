@@ -114,7 +114,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const successDialog = document.querySelector('#success-dialog');
 
   if (form && statusMsg && submitBtn) {
-    form.action = "bound-theta.vercel.app/api/contact";
+    form.action = "https://bound-theta.vercel.app/api/contact";
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       statusMsg.className = 'form-status';
